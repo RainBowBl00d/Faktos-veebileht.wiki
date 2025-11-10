@@ -1,8 +1,8 @@
 # Faktos-veebileht
 
-Welcome to the Faktos-veebileht MVP wiki!
+Welcome to the Faktos-veebileht wiki!
 
-This project is a simple web application built using JavaScript (mainly), CSS, and HTML. Its goal is to deliver factual web content, fast and simply.
+This project is a simple web application built using JavaScript (mainly), CSS, and HTML. 
 
 ## Main Features
 

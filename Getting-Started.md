@@ -3,7 +3,7 @@
 Follow these steps to run the Faktos-veebileht MVP locally:
 
 ## Requirements
-- Web browser (latest Chrome/Firefox recommended)
+- Web browser
 - [Git](https://git-scm.com/) (for cloning the repository)
 
 ## Clone the repo

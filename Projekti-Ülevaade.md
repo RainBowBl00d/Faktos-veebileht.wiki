@@ -1,14 +1,14 @@
-# Projekti Ülevaade
+# Project Overview
 
-## Projekti eesmärk
-See veebileht on loodud selleks, et kasutajad saaksid õppida ja harjutada kiiret trükkimist. Leht sisaldab erinevaid harjutusi ja teste, mille abil saab oma trükikiirust parandada ning edusamme jälgida.
+## Project Goal
+This website is created so that users can learn and practice fast typing. The site includes various exercises and tests that help improve typing speed and track progress.
 
-## Tiimiliikmed
-- Innar
-- Lauri
-- Taivo
+## Team Members
+- Innar  
+- Lauri  
+- Taivo  
 
-## Tiimi tööjaotus
-- Lauri: Homepage
-- Innar: Kiirkirjutamise harjutamis leht
-- Taivo: Kiirkirjutamise Testimis leht
+## Team Task Distribution
+- Lauri: Homepage  
+- Innar: Fast typing practice page  
+- Taivo: Fast typing test page

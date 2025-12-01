@@ -6,7 +6,7 @@ See veebileht on loodud selleks, et kasutajad saaksid õppida ja harjutada kiire
 ## Tiimiliikmed
 - Innar
 - Lauri
--Taivo
+- Taivo
 
 ## Tiimi tööjaotus
 - Lauri: Homepage

@@ -1,6 +1,6 @@
 # Getting Started
 
-Follow these steps to run the Faktos-veebileht MVP locally:
+Follow these steps to run the Faktos-veebileht locally:
 
 ## Requirements
 - Web browser

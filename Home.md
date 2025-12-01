@@ -2,7 +2,7 @@
 
 Welcome to the Faktos-veebileht wiki!
 
-This project is a simple web application built using JavaScript (mainly), CSS, and HTML. 
+This project is a simple web application built using JavaScript, CSS, and HTML. 
 
 ## Main Features
 

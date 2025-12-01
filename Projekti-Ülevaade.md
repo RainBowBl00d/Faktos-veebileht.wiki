@@ -11,4 +11,4 @@ See veebileht on loodud selleks, et kasutajad saaksid õppida ja harjutada kiire
 ## Tiimi tööjaotus
 - Lauri: Homepage
 - Innar: Kiirkirjutamise harjutamis leht
-- Taivo: Kiirkirjutamise Tstimis leht
+- Taivo: Kiirkirjutamise Testimis leht
